@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <capability android:name="actions.intent.GET_FINANCIAL_SUMMARY">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.example.budgettracker"
+            android:targetClass="com.example.budgettracker.MainActivity">
+            <!-- This will open the app and we can handle the "summary" parameter to show the AI overview -->
+            <parameter
+                android:name="financialSummary.feature"
+                android:key="screen"
+                android:value="summary" />
+        </intent>
+    </capability>
+</shortcuts>
