@@ -31,7 +31,10 @@ android {
 
     signingConfigs {
         create("release") {
-            initWith(getByName("debug"))
+            storeFile = file("C:/Users/visakh.v/.android/finance-suite-release.jks")
+            storePassword = "android_finance_2026"
+            keyAlias = "finance_suite"
+            keyPassword = "android_finance_2026"
         }
     }
 
